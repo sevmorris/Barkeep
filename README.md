@@ -1,3 +1,5 @@
+> **Retired on 2026-12-06 — use [Dipstick](https://github.com/sevmorris/Dipstick) 0.17 or later instead.** Dipstick took in Barkeep's window, in its mrk mode, as its Homebrew window (**Homebrew…** in the menu bar window, or ⇧⌘B), with brew's output in Dipstick's console. It takes over Barkeep's **Commit and Push Brewfile Changes** setting. Download it from the [Dipstick releases](https://github.com/sevmorris/Dipstick/releases/latest). Dipstick runs only on Apple Silicon and opens only mrk's Brewfile, so on an Intel Mac, or for a Brewfile outside mrk, keep Barkeep 1.19.3, the last release, which the download below still gets. Barkeep gets no further updates, and an installed copy keeps reporting itself current, since its update check reads this repository's releases. This repository is archived and kept for reference.
+
 **Homebrew Manager for macOS**
 
 Barkeep is a native macOS app for managing Homebrew packages. Browse and manage your Brewfile, view package details, and run brew commands — all from a clean three-column interface.
